@@ -32,7 +32,7 @@ if(isset($_POST['user']) && isset($_POST['pass'])){
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>登陆-阿莫源码社区授权系统</title>
+<title>登陆-一颗优雅草科技授权系统</title>
 
 <link href="../css/bootstrap.min.css" rel="stylesheet">
 <link href="../css/datepicker3.css" rel="stylesheet">

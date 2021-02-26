@@ -7,7 +7,7 @@ if($islogin==1){}else exit("<script language='javascript'>window.location.href='
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>增加授权-阿莫源码社区授权系统</title>
+<title>增加授权-一颗优雅草科技授权系统</title>
 <?php
 include("head.php");
 ?>

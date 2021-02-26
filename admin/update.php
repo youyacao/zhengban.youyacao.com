@@ -132,7 +132,7 @@ include("head.php");
 			<div class="col-md-12">
 			<div class="panel panel-info">
 					<div class="panel-heading"><span class="glyphicon glyphicon-cog"></span> 检测更新</div>
-					<div class="panel-body box"><div class="alert alert-success"><font color="green">感谢您使用阿莫源码社区授权程序！</font><br><font color="red">当前版本：V1.2（商业版）</font></div><br>
+					<div class="panel-body box"><div class="alert alert-success"><font color="green">感谢您使用一颗优雅草科技授权程序！</font><br><font color="red">当前版本：V1.2（商业版）</font></div><br>
 					 <a class="btn btn-primary btn-block" type="button"  href="http://www.bcb5.com/jq.php" target="_blank">点击检测更新</a></div>
 
 				
