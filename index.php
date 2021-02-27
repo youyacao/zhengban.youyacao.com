@@ -17,7 +17,7 @@ include("admin/set_ini.php");
 	<link rel="stylesheet" href="/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/animate.min.css">
-    <link rel="stylesheet" href="assets/css/font-awesome.min.css">
+
 	<link rel="stylesheet" href="/css/font-awesome.min.css">
     <!--[if lt IE 9]>
     <script src="assets/js/html5shiv.js"></script>

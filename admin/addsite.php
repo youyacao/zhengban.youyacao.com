@@ -7,7 +7,7 @@ if($islogin==1){}else exit("<script language='javascript'>window.location.href='
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>增加站点-一颗优雅草科技授权系统</title>
+<title>增加站点-不错吧授权系统</title>
 <?php
 include("head.php");
 ?>
@@ -191,7 +191,7 @@ exit("<script language='javascript'>alert('添加失败，可能域名已存在�
             </div><br/>
             <div class="input-group">
               <span class="input-group-addon">域名</span>
-              <input type="text" name="url" value="" class="form-control" placeholder="www.bcb5.com,www.emyrin.com" autocomplete="off" required/>
+              <input type="text" name="url" value="" class="form-control" placeholder="songshu.youyacao.com,www.youyacao.com" autocomplete="off" required/>
             </div><br/>
             <div class="form-group">
               <div class="col-sm-12"><input type="submit" value="添加" class="btn btn-primary form-control"/></div>
