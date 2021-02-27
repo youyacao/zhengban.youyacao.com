@@ -32,7 +32,7 @@ include("admin/set_ini.php");
         <div class="content cover text-center">
           <div class="row">
             <div class="col-lg-12">
-              <h1 class="animated hiding" data-animation="fadeInDown" data-delay="300" ><?php echo $ini['webname']?></h1>
+              <h1 class="animated hiding" data-animation="fadeInDown" data-delay="300" >优雅草·正版查询验证系统官网</h1>
               <a class="btn btn-info" data-animation="fadeIn" data-delay="900" href="/">正版查询</a>
 			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系站长</a>
             </div>
@@ -50,7 +50,7 @@ include("admin/set_ini.php");
               <span class="icon-bar"></span>
               <span class="icon-bar"></span>
             </button>
-            <a class="navbar-brand nav-external" href="#home">【一颗优雅草科技】授权</a>
+            <a class="navbar-brand nav-external" href="#home">【成都市一颗优雅草科技】授权</a>
           </div>
           <div class="collapse navbar-collapse">
             <ul class="nav navbar-nav navbar-right">
