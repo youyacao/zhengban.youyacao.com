@@ -91,7 +91,24 @@ include("api.inc.php");
 if($url=$_GET['url']) {
 	echo '<label>查询域名/QQ号：</label>'.$url.'<br>';
 	$info = checkauth2($url);
-	$version = ($info['version'] == 1) ? '旗舰版':'专业版';
+	$arr = [
+	        '0' => '松鼠专业版',
+	        '1' => '松鼠旗舰版',
+	        '2' => '松鼠服务版',
+	        '3' => '松鼠S旗舰版',
+	        '4' => '松鼠S专业版',
+	        '5' => '松鼠S服务版',
+	        '6' => '松鼠F旗舰版',
+	        '7' => '松鼠F专业版',
+	        '8' => '松鼠F服务版',
+	        '9' => '松鼠Q旗舰版',
+	        '10' => '松鼠Q专业版',
+	        '11' => '松鼠Q服务版',
+	        '12' => '松鼠G旗舰版',
+	        '13' => '松鼠G专业版',
+	        '14' => '松鼠G服务版'
+	    ];
+	$version = $arr[$info['version']] ?? '';
 	if($info) {
 		echo '<div class="alert alert-success"><img src="static/ico_success.png">查询结果：官方正版</br> <span style="color: #ff0000;">'.$version.'</span>授权！, <span style="color: #438bca;">授权时间：'.$info['date'].' </span></br>该用户购买了优雅草的正版产品系统比并享有技术支持，系统完整无漏洞可放心使用！</div>';
 	}else{
