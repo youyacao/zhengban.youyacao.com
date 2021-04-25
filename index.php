@@ -173,5 +173,17 @@ $DB->close();
     <script src="assets/js/twitterFetcher.min.js"></script>
     <script src="assets/js/script.js"></script>
 
+
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?0e0cce8058798dec847fde09c3b2d57e";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+
   </body>
 </html>
