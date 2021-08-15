@@ -33,8 +33,9 @@ include("admin/set_ini.php");
           <div class="row">
             <div class="col-lg-12">
               <h1 class="animated hiding" data-animation="fadeInDown" data-delay="300" >优雅草·正版查询验证系统官网</h1>
+			  			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4923-1-1.html">购买价格</a>
               <a class="btn btn-info" data-animation="fadeIn" data-delay="900" href="/">正版查询</a>
-			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系站长</a>
+			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系客服</a>
             </div>
           </div>
         </div>
@@ -50,7 +51,7 @@ include("admin/set_ini.php");
               <span class="icon-bar"></span>
               <span class="icon-bar"></span>
             </button>
-            <a class="navbar-brand nav-external" href="#home">【成都市一颗优雅草科技】授权</a>
+            <a class="navbar-brand nav-external" href="#home">【成都市一颗优雅草科技】授权查询中心</a>
           </div>
           <div class="collapse navbar-collapse">
             <ul class="nav navbar-nav navbar-right">
@@ -80,6 +81,8 @@ include("admin/set_ini.php");
               <p>
 	 <form action="?" class="form-sign" method="get" name="auth" onSubmit="return checkURL();">
 	 (QQ号直接输入，域名不要带http://)
+	 <br>
+	 获得合法运营权/获得技术支持/获得更多品牌推广
 	 <input type="text" class="form-control" name="url" value=""><br>
 	 <input type="submit" class="btn btn-primary btn-block" name="submit" value="点击查询"><br/>
 	 <br/>
@@ -131,7 +134,18 @@ $DB->close();
           <div class="heading">
             <h2>联系方式</h2>
             <div class="border"></div>
-            <p>你可以通过以下方式联系我们.</p>
+            <p>你可以通过以下方式联系我们.为什么需要获得商业授权？</p>
+			<p>商业授权用户
+
+由优雅草网络商业授权中心颁发的系统商业运营授权许可证，经过认证后您将拥有商业授权用户身份，并且享有使用系统进行商业运营的合法权利。</p>
+
+<p>
+
+
+非商业授权用户
+
+使用系统(免费版)的用户，仅供从事学习研究之用，不具备商业运作的合法性，仅供个人使用；如果未获取优雅草网络官方授权而从事商业行为，成都市一颗优雅草科技保留对其使用系统停止升级、 关闭、甚至对其商业运作行为媒体曝光和追究法律责任的起诉权利。</p>
+			
           </div>
           <div class="row">
             <div class="col-lg-4 animated hiding" data-animation="fadeInRight" data-delay="600">
@@ -158,6 +172,10 @@ $DB->close();
             <p class="copyright"> 
 			Copyright 2021  <a href="https://zhengban.youyacao.com/" title="一颗优雅草科技授权查询" target="_blank">成都市一颗优雅草科技有限公司</a> -系统正版授权查询验证
         </br>授权查询唯一网址 zhengban.youyacao.com 
+		</br>
+		合法购买优雅草授+技术支持服务
+		
+		具备使用系统商业运行合法性避免了法律纠纷，安全地使用系统，而无后顾之忧提高了用户商业信誉度，很容易积累自身品牌价值，与用户口碑。
             </p>
           </div>
         </div>
