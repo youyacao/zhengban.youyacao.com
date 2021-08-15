@@ -83,7 +83,7 @@ include("admin/set_ini.php");
 	 (QQ号直接输入，域名不要带http://)
 	 <br>
 	 获得合法运营权/获得技术支持/获得更多品牌推广
-	 <input type="text" class="form-control" name="url" value=""><br>
+	 <input type="text" class="form-control" name="url" value="" placeholder="请输入您要查询的授权域名或者QQ号" ><br>
 	 <input type="submit" class="btn btn-primary btn-block" name="submit" value="点击查询"><br/>
 	 <br/>
 
