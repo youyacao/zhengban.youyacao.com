@@ -33,7 +33,9 @@ include("admin/set_ini.php");
           <div class="row">
             <div class="col-lg-12">
               <h1 class="animated hiding" data-animation="fadeInDown" data-delay="300" >优雅草·正版查询验证系统官网</h1>
-			  			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4923-1-1.html">购买价格</a>
+			   <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4923-1-1.html">产品大全</a>
+			  			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4932-1-1.html">购买服务</a>
+						  		  			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4932-1-1.html">购买授权</a>
               <a class="btn btn-info" data-animation="fadeIn" data-delay="900" href="/">正版查询</a>
 			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系客服</a>
             </div>
