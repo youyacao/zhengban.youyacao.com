@@ -37,7 +37,7 @@ include("admin/set_ini.php");
 			  			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4932-1-1.html">购买服务</a>
 						  		  			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="https://bbs.youyacao.com/thread-4932-1-1.html">购买授权</a>
               <a class="btn btn-info" data-animation="fadeIn" data-delay="900" href="/">正版查询</a>
-			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系客服</a>
+			  <a class="btn btn-danger" data-animation="fadeIn" data-delay="900" href="http://wpa.qq.com/msgrd?V=3&uin=2853810243&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系企业QQ</a>
             </div>
           </div>
         </div>
@@ -64,7 +64,7 @@ include("admin/set_ini.php");
                 <a href="/">正版查询</a>
               </li>
               <li>
-                <a href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系我们</a>
+                <a href="http://wpa.qq.com/msgrd?V=3&uin=2853810243&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">联系我们</a>
               </li>
             </ul>
           </div>
@@ -156,7 +156,7 @@ $DB->close();
             </div>
             <div class="col-lg-4 animated hiding" data-animation="fadeInDown" data-delay="300">
               <i class="fa fa-qq fa-3x"></i>
-              <a href="http://wpa.qq.com/msgrd?V=3&uin=422108995&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">422108995</a>
+              <a href="http://wpa.qq.com/msgrd?V=3&uin=2853810243&Site=%E6%9D%BE%E9%BC%A0%E5%AE%98%E7%BD%91&Menu=yes&from=zhengban">企业Q2853810243</a>
             </div>
             <div class="col-lg-4 animated hiding" data-animation="fadeInLeft" data-delay="600">
               <i class="fa fa-envelope fa-3x"></i>
@@ -177,7 +177,7 @@ $DB->close();
 		</br>
 		合法购买优雅草授+技术支持服务
 		
-		具备使用系统商业运行合法性避免了法律纠纷，安全地使用系统，而无后顾之忧提高了用户商业信誉度，很容易积累自身品牌价值，与用户口碑。
+		具备使用系统商业运行合法性避免了法律纠纷，安全地使用系统，而无后顾之忧提高了用户商业信誉度，很容易积累自身品牌价值，与用户口碑。	</br>企业Q:2853810243
             </p>
           </div>
         </div>
