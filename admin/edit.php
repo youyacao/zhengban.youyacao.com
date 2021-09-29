@@ -173,21 +173,20 @@ if(isset($_POST['submit'])) {
 					 	<option value="2">松鼠授权+全面技术支持</option>
 					 
 					 	<option value="3">蜻蜓授权+论坛技术支持</option>
-							<option value="4">蜻蜓S专业版</option>
-						<option value="5">蜻蜓S服务版</option>
+							<option value="4">蜻蜓授权+QQ技术支持</option>
+						<option value="5">蜻蜓授权+全面技术支持</option>
                 
 				<?php }else{?>
 				
 				
 			
-					
-					<option value="0">松鼠授权+论坛技术支持</option>
-					 <option value="1">松鼠授权+QQ技术支持</option>
-					 	<option value="2">松鼠授权+全面技术支持</option>
-					 
-					 	<option value="3">蜻蜓授权+论坛技术支持</option>
-							<option value="4">蜻蜓S专业版</option>
-						<option value="5">蜻蜓S服务版</option>
+				<option value="0">松鼠授权+论坛技术支持</option>
+				 <option value="1">松鼠授权+QQ技术支持</option>
+				 	<option value="2">松鼠授权+全面技术支持</option>
+				 
+				 	<option value="3">蜻蜓授权+论坛技术支持</option>
+						<option value="4">蜻蜓授权+QQ技术支持</option>
+					<option value="5">蜻蜓授权+全面技术支持</option>
 				<?php }?>
               </select></div>
             </div><br/>

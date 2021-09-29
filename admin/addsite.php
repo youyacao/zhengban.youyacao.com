@@ -173,8 +173,8 @@ exit("<script language='javascript'>alert('添加失败，可能域名已存在�
 						 	<option value="2">松鼠授权+全面技术支持</option>
 						 
 						 	<option value="3">蜻蜓授权+论坛技术支持</option>
-								<option value="4">蜻蜓S专业版</option>
-							<option value="5">蜻蜓S服务版</option>
+								<option value="4">蜻蜓授权+QQ技术支持</option>
+							<option value="5">蜻蜓授权+全面技术支持</option>
               </select>
             </div><br/>
             <div class="input-group">
