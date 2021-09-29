@@ -168,52 +168,26 @@ if(isset($_POST['submit'])) {
 				<?php if($row['version']==1){?>
 			
 					
-					
-							<option value="14">蜻蜓G服务版</option>
-					<option value="13">蜻蜓G专业版</option>
-					<option value="12">蜻蜓G旗舰版</option>
-					
-							<option value="11">蜻蜓Q服务版</option>
-					<option value="10">蜻蜓Q专业版</option>
-					<option value="9">蜻蜓Q旗舰版</option>
-						
-					<option value="8">蜻蜓F服务版</option>
-					<option value="7">蜻蜓F专业版</option>
-					<option value="6">蜻蜓F旗舰版</option>
-					
-					<option value="5">蜻蜓S服务版</option>
-					<option value="4">蜻蜓S专业版</option>
-					<option value="3">蜻蜓S旗舰版</option>
-					<option value="2">松鼠服务版</option>
-				
-				<option value="0">松鼠专业版</option>
-                <option value="1">松鼠旗舰版</option>
+					<option value="0">松鼠授权+论坛技术支持</option>
+					 <option value="1">松鼠授权+QQ技术支持</option>
+					 	<option value="2">松鼠授权+全面技术支持</option>
+					 
+					 	<option value="3">蜻蜓授权+论坛技术支持</option>
+							<option value="4">蜻蜓S专业版</option>
+						<option value="5">蜻蜓S服务版</option>
                 
 				<?php }else{?>
 				
 				
 			
 					
-					
-							<option value="14">蜻蜓G服务版</option>
-					<option value="13">蜻蜓G专业版</option>
-					<option value="12">蜻蜓G旗舰版</option>
-					
-							<option value="11">蜻蜓Q服务版</option>
-					<option value="10">蜻蜓Q专业版</option>
-					<option value="9">蜻蜓Q旗舰版</option>
-						
-					<option value="8">蜻蜓F服务版</option>
-					<option value="7">蜻蜓F专业版</option>
-					<option value="6">蜻蜓F旗舰版</option>
-					
-					<option value="5">蜻蜓S服务版</option>
-					<option value="4">蜻蜓S专业版</option>
-					<option value="3">蜻蜓S旗舰版</option>
-					<option value="2">松鼠服务版</option>
-				
-				<option value="0">松鼠专业版</option>
-                <option value="1">松鼠旗舰版</option>
+					<option value="0">松鼠授权+论坛技术支持</option>
+					 <option value="1">松鼠授权+QQ技术支持</option>
+					 	<option value="2">松鼠授权+全面技术支持</option>
+					 
+					 	<option value="3">蜻蜓授权+论坛技术支持</option>
+							<option value="4">蜻蜓S专业版</option>
+						<option value="5">蜻蜓S服务版</option>
 				<?php }?>
               </select></div>
             </div><br/>
