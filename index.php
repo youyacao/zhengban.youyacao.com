@@ -75,17 +75,17 @@ include("admin/set_ini.php");
       <div class="container">
         <div class="content text-center">
           <div class="heading">
-            <h2>输入域名/授权QQ查询</h2>
+            <h2>输入域名/授权QQ/论坛ID查询</h2>
             <div class="border"></div>
           </div>  
 	 
 	  <div class="col-sm-12 col-md-8 col-lg-6 center-block service animated hiding" style="float: none;" data-animation="fadeInUp" data-delay="300">
               <p>
 	 <form action="?" class="form-sign" method="get" name="auth" onSubmit="return checkURL();">
-	 (QQ号直接输入，域名不要带http://)
+	 (QQ号直接输入，域名不要带http://和尾/)
 	 <br>
 	 获得合法运营权/获得技术支持/获得更多品牌推广
-	 <input type="text" class="form-control" name="url" value="" placeholder="请输入您要查询的授权域名或者QQ号" ><br>
+	 <input type="text" class="form-control" name="url" value="" placeholder="请输入您要查询的授权域名/论坛ID或者QQ号" ><br>
 	 <input type="submit" class="btn btn-primary btn-block" name="submit" value="点击查询"><br/>
 	 <br/>
 
