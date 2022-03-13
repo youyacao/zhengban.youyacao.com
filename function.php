@@ -173,7 +173,7 @@ function checkauth($url,$authcode) {
 }
 function checkauth2($url) {
 	global $DB;
-	$row=$DB->get_row("SELECT * FROM auth_site WHERE url='$url' OR uid='$url' limit 1");
+	$row=$DB->get_row("SELECT * FROM auth_site WHERE url='$url' OR uid='$url' OR bbsid='$url' limit 1");
 	if ($row['active']==1) {
 		return $row;
 	} else {
