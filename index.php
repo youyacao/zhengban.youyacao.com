@@ -107,7 +107,7 @@ if($url=$_GET['url']) {
 	    ];
 	$version = $arr[$info['version']] ?? '';
 	if($info) {
-		echo '<div class="alert alert-success"><img src="static/ico_success.png">查询结果：官方正版</br> <span style="color: #ff0000;">'.$version.'</span>授权！, <span style="color: #438bca;">授权时间：'.$info['date'].' </span></br>该用户购买了优雅草的正版产品系统比并享有技术支持，系统完整无漏洞可放心使用！</div>';
+		echo '<div class="alert alert-success"><img src="static/ico_success.png">查询结果：官方正版</br> <span style="color: #ff0000;">'.$version.'</span>授权！, <span style="color: #438bca;">授权时间：'.$info['date'].' </span></br>该用户购买了优雅草的正版产品系统并享有技术支持，系统完整无漏洞可放心使用！</div>';
 	}else{
 		echo '<div class="alert alert-danger"><img src="static/ico_tip.png">查询结果：该域名/QQ号未授权！</br>非常危险，使用或者访问未经授权的系统不仅会有极大的安全隐患且运营主体单位会承担相应的知识产权版权纠纷带来的法律后果</div>';
 	}
