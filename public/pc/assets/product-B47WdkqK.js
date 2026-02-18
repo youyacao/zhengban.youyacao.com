@@ -1,0 +1,1 @@
+import{D as r}from"./index-CJrkTDAd.js";function i(t){return r("/verify.product/seriesList",t)}function o(t){return r("/verify.product/detail",{id:t})}export{o as getProductDetail,i as getProductSeriesList};

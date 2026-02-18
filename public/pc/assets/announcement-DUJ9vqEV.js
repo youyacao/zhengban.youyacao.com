@@ -1,0 +1,1 @@
+import{D as e}from"./index-CJrkTDAd.js";const a={1:"系统公告",2:"安全通告",3:"版本更新",4:"售后政策"};function o(n){return e("/verify.announcement/lists",n)}function i(n){return e("/verify.announcement/detail",{id:n})}export{a,i as b,o as g};

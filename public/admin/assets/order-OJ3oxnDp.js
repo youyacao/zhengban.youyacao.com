@@ -1,0 +1,1 @@
+import{r as e}from"./index-DjtpgbII.js";function i(r){return e.get({url:"/verify.verifyOrder/lists",params:r},{ignoreCancelToken:!0})}function o(r){return e.get({url:"/verify.verifyOrder/detail",params:r})}function u(r){return e.post({url:"/verify.verifyOrder/audit",params:r})}export{u as a,i as b,o};
